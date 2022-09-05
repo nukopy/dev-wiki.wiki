@@ -1,7 +1,0 @@
-## Language
-
-- Go
-- Python
-
-## Network
-
